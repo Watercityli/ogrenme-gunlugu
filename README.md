@@ -1,6 +1,6 @@
 # Öğrenme Günlüğüm
 
-Bu günlükte derslerde ve kendi çalışmalarımda yeni öğrendiğim konuları kısa notlar halinde topluyorum.
+Programlama ve diğer derslerde karşılaştığım konuları buraya not ediyorum.
 
 ## Notlar
 
