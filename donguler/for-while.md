@@ -4,7 +4,7 @@
 Programlamaya Giriş dersinde döngüler konusunu işlerken for ve while'ın ikisiyle de aynı işi yapabildiğimi fark edince hangisini ne zaman kullanmam gerektiğini merak ettim ve konuyu biraz daha araştırdım.
 
 ## Ne öğrendim?
-for ve while aslında aynı işi yapabiliyor, her for döngüsü bir while döngüsüne çevrilebiliyor. Fark kullanım yerinde: döngünün kaç kere döneceği baştan belliyse ve bir sayaç varsa for daha uygun oluyor, çünkü başlangıç, koşul ve artırma tek satırda duruyor. Kaç kere döneceği belli değilse, döngü sadece bir koşul sağlanana kadar dönüyorsa da while daha mantıklı oluyor.
+for ve while aslında aynı işi yapabiliyor ve her for döngüsü bir while döngüsüne çevrilebiliyor. Fark kullanım yerinde: döngünün kaç kere döneceği baştan belliyse ve bir sayaç varsa for daha uygun oluyor. Çünkü başlangıç, koşul ve artırma tek satırda duruyor. Kaç kere döneceği belli değilse döngü sadece bir koşul sağlanana kadar dönüyor ise while daha mantıklı oluyor. Kodun okunabilir olması önemli olduğu için hangi durumda hangisini kullanacağıma ekstra dikkat etmek istedim.
 
 ## Örnek
 ```cpp
